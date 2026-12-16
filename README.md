@@ -25,7 +25,7 @@ Before getting started, check out how to create an account and obtain an API tok
 
 ## Notebooks
 
-### Getting Started
+### Get started with these Impresso notebooks
 
 The notebooks in the [`starter`](https://github.com/impresso/impresso-datalab-notebooks/tree/main/starter) folder will help you get started with the Impresso Public API and Python library:
 
@@ -33,8 +33,7 @@ The notebooks in the [`starter`](https://github.com/impresso/impresso-datalab-no
 - [A quick guide to searching with Impresso library](https://github.com/impresso/impresso-datalab-notebooks/blob/main/starter/search_ImpressoAPI.ipynb) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/impresso/impresso-datalab-notebooks/blob/main/starter/search_ImpressoAPI.ipynb)
 
 
-
-### Explore and Visualise your Impresso data
+### Explore and analyse your Impresso Data
 
 The notebooks in the [`explore-vis`](https://github.com/impresso/impresso-datalab-notebooks/tree/main/explore-vis) folder help you build complementary views on your Impresso data:
 
@@ -42,15 +41,32 @@ The notebooks in the [`explore-vis`](https://github.com/impresso/impresso-datala
 - [Visualising Place Entities on Maps](https://github.com/impresso/impresso-datalab-notebooks/blob/main/explore-vis/place-entities_map.ipynb) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/impresso/impresso-datalab-notebooks/blob/main/explore-vis/place-entities_map.ipynb)
 - [Inspecting my collection with data visualisation tools](https://github.com/impresso/impresso-datalab-notebooks/blob/main/explore-vis/inspecting_my_collection.ipynb) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/impresso/impresso-datalab-notebooks/blob/main/explore-vis/inspecting_my_collection.ipynb)
 
-### Annotate your Documents with Impresso Models
+### Annotate your documents with Impresso Models
 
 The notebooks in the [`annotate`](https://github.com/impresso/impresso-datalab-notebooks/tree/main/annotate) folder demonstrate how to use Impresso models, either from the [Hugging Face hub](https://huggingface.co/impresso-project) or through the Impresso API. These notebooks guide you in annotating your documents to produce annotations that are compatible with those in the Impresso corpus.
 
 - [Language Identification with impresso-pipelines Package](https://github.com/impresso/impresso-datalab-notebooks/blob/main/annotate/langident_pipeline_demo.ipynb) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/impresso/impresso-datalab-notebooks/blob/main/annotate/langident_pipeline_demo.ipynb)
 - [OCR Quality Assessment with impresso-pipelines Package](https://github.com/impresso/impresso-datalab-notebooks/blob/main/annotate/ocrqa_pipeline_demo.ipynb) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/impresso/impresso-datalab-notebooks/blob/main/annotate/ocrqa_pipeline_demo.ipynb)
 - [Media Agencies Recognition with impresso-pipelines Package](https://github.com/impresso/impresso-datalab-notebooks/blob/main/annotate/mediaagencies_pipeline_demo.ipynb) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/impresso/impresso-datalab-notebooks/blob/main/annotate/mediaagencies_pipeline_demo.ipynb)
+- [Solr normalisation with the impresso-pipelines package](https://github.com/impresso/impresso-datalab-notebooks/blob/main/annotate/solrnormalization_pipeline_demo.ipynb)
+- [LDA topics with the impresso-pipelines package](https://github.com/impresso/impresso-datalab-notebooks/blob/main/annotate/ldatopics_pipeline_demo.ipynb)
+- [Named entity processing with Impresso models](https://github.com/impresso/impresso-datalab-notebooks/blob/main/annotate/NE-processing_ImpressoHF.ipynb)
+- [From a Novel to the Press: Finding Monte-Cristo with Impresso Entities](https://github.com/impresso/impresso-datalab-notebooks/blob/main/annotate/NE-processing_ImpressoAPI.ipynb)
 
 
+### Create vector representations of your data
+
+The notebooks in the [`embeddings`](https://github.com/impresso/impresso-datalab-notebooks/tree/main/embeddings) folder introduces you to Impresso embeddings essentials and guide you through how to use vector representations of the Impresso data to search across languages and formats. 
+
+- [Introduction to embeddings with Impresso data](https://github.com/impresso/impresso-datalab-notebooks/blob/main/embeddings/explore_introduction-to-embeddings.ipynb)
+- [Explore historical images through text-to-image search and visual similarity](https://github.com/impresso/impresso-datalab-notebooks/blob/main/embeddings/explore_multimodal-embeddings.ipynb)
+
+### Manipulate data and navigate between Web App and Datalab 
+
+The notebooks in the [`data-handling`](https://github.com/impresso/impresso-datalab-notebooks/tree/main/annotate) folder feature workflows to manipulate Impresso data through the Impresso Python library to create samples or upload collections, navigating between the Impresso Web App and Impresso Datalab environments. 
+
+- [Stratified Sampling of Articles into an Impresso Collection](https://github.com/impresso/impresso-datalab-notebooks/blob/main/explore-vis/sampling_articles_into_collection.ipynb)
+- [Uploading Impresso content items into a user collection](https://github.com/impresso/impresso-datalab-notebooks/blob/main/explore-vis/create_impresso_collection_from_csv.ipynb)
 
 
 ## About Impresso
@@ -68,7 +84,7 @@ and the Luxembourg National Research Fund under grant No. 17498891.
 
 ### Copyright
 
-Copyright (C) 2024 The Impresso team.
+Copyright (C) 2026 The Impresso team.
 
 ### License
 
