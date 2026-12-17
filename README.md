@@ -65,7 +65,7 @@ The notebooks in the [`embeddings`](https://github.com/impresso/impresso-datalab
 
 The notebooks in the [`data-handling`](https://github.com/impresso/impresso-datalab-notebooks/tree/main/annotate) folder feature workflows to manipulate Impresso data through the Impresso Python library to create samples or upload collections, navigating between the Impresso Web App and Impresso Datalab environments. 
 
-- [Stratified sampling of articles into an Impresso user collection](https://github.com/impresso/impresso-datalab-notebooks/blob/9241ee449160aeec1d93cb1fa22f25ebc1c25c71/unpublished-notebooks/sampling_articles_into_collection.ipynb) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/impresso/impresso-datalab-notebooks/blob/main/data-handling/sampling_articles_into_collection.ipynb)
+- [Stratified sampling of articles into an Impresso user collection](https://github.com/impresso/impresso-datalab-notebooks/blob/main/data-handling/sampling_articles_into_collection.ipynb) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/impresso/impresso-datalab-notebooks/blob/main/data-handling/sampling_articles_into_collection.ipynb)
 - [Uploading Impresso content items into a user collection](https://github.com/impresso/impresso-datalab-notebooks/blob/main/data-handling/create_impresso_collection_from_csv.ipynb) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/impresso/impresso-datalab-notebooks/blob/main/data-handling/create_impresso_collection_from_csv.ipynb)
 
 
