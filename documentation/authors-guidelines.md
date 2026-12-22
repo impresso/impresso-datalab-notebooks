@@ -21,5 +21,7 @@ Impresso Datalab notebooks go through peer-review before they are made publicly 
 
 - Impresso Datalab publishes Jupyter notebooks that should also run on Google Colab. To facilitate the preparation of new notebooks, we offer a notebook template. [Impresso_datalab_NBlayout.ipynb](https://colab.research.google.com/drive/13NblY30kjavNB_38FCd5etIaclDG3OYP?usp=sharing#scrollTo=pDQrAEPTv81T)
 
+- When you send a revised version of your notebook, start from the latest version on GitHub and keep the original file name. This preserves the history of the notebook, including your contributions.
+
 Get familiar with Datalab style by looking at our published notebooks (https://github.com/impresso/impresso-datalab-notebooks/tree/main?tab=readme-ov-file#notebooks) 
 

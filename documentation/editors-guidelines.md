@@ -5,6 +5,25 @@ Editor’s procedures for each phase of the editorial pipeline:
 <img width="1920" height="1080" alt="3" src="https://github.com/user-attachments/assets/ec88ec5d-1d4c-4d2a-b3c7-1942e7dccec6" />
 
 
+## Updating, moving and renaming notebooks (all phases)
+
+GitHub keeps the full history of every notebook: what changed, when, and who contributed. This only works if GitHub can recognise a revised notebook as the same file.
+
+**Revising a notebook**
+- Keep the **same file name in the same folder**. Do not add a new copy such as `my_notebook1.ipynb` or `my_notebook_revised.ipynb`: GitHub treats it as a new notebook, and the link to the earlier versions and their authors is lost.
+- Start from the latest version on GitHub, so that you do not overwrite changes made by others.
+- If an author or reviewer sends you a file, check its name before you add it. Browsers often add "(1)" to downloaded files.
+- Commit the change on a branch and open a pull request.
+
+**Moving or renaming a notebook**
+- Move the existing file (`git mv old-folder/notebook.ipynb new-folder/notebook.ipynb`, or move it in your file browser and commit with GitHub Desktop). Do not upload it again in the new place.
+- Commit the move **separately from any changes to the content**, so that GitHub can follow it.
+- Update links to the old location: the "Open in Colab" button in the notebook itself, the README and other notebooks. The automatic checks cover links in READMEs, but not links inside notebooks.
+
+**Finding the earlier history**
+
+After a move, the history page on GitHub stops at the move. Click "Browse History" at the bottom of the list to see the earlier versions. On the command line, use `git log --follow -- path/to/notebook.ipynb`.
+
 ## Phase 0: Notebook is under production
 - The editor is responsible for getting in touch with the author and supporting them in the development of a new notebook for the Impresso Datalab. The editor should ensure the notebook fits the purpose of Datalab and that the topic has the potential of benefiting our users. 
 - The editor should also advise the authors with regards to the use of our template. Share the template and make sure authors follow it. 
